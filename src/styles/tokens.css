@@ -1,0 +1,30 @@
+:root {
+  /* ---- Kerala tropical midday palette ---- */
+  --sky-top: #4ea6e6;
+  --sky-haze: #cdeafe;
+  --paddy-green: #6bbf3a;
+  --leaf-deep: #2f7d33;
+  --leaf-mid: #4ea33f;
+  --terracotta: #b9472f;
+  --laterite: #d8b48a;
+  --wall-white: #f4ece0;
+  --sand-path: #cbb083;
+  --water-teal: #2f9fa6;
+
+  --ink: #18230f;
+  --ink-dim: #41513a;
+  --paper: rgba(255, 252, 244, 0.82);
+  --paper-border: rgba(47, 125, 51, 0.28);
+
+  /* ---- Typography ---- */
+  --font-display: "Segoe UI", system-ui, sans-serif;
+  --font-mono: "Cascadia Code", "Consolas", ui-monospace, monospace;
+
+  --text-hero: clamp(2rem, 1rem + 5vw, 4.5rem);
+  --text-base: clamp(0.95rem, 0.9rem + 0.3vw, 1.05rem);
+
+  /* ---- Motion ---- */
+  --duration-fast: 140ms;
+  --duration-normal: 320ms;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}

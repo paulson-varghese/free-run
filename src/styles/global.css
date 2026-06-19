@@ -1,0 +1,64 @@
+@import "./tokens.css";
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  background: linear-gradient(var(--sky-top), var(--sky-haze));
+  color: var(--ink);
+  font-family: var(--font-display);
+  overflow: hidden;
+  overscroll-behavior: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  position: relative;
+}
+
+/* The 3D canvas fills the viewport; UI floats above it. */
+.scene-root {
+  position: fixed;
+  inset: 0;
+  cursor: grab;
+  touch-action: none;
+}
+.scene-root:active {
+  cursor: grabbing;
+}
+
+.ui-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 10;
+}
+
+/* Interactive UI children re-enable pointer events explicitly. */
+.ui-layer button,
+.ui-layer a,
+.ui-layer .interactive {
+  pointer-events: auto;
+}
+
+::selection {
+  background: var(--paddy-green);
+  color: var(--wall-white);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
